@@ -1,0 +1,28 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.sof
+*.pof
+
+# ModelSim generated files
+work/
+simulation/
+*.wlf
+*.vstf
+*.mpf
+transcript
+modelsim.ini
+
+# Python
+__pycache__/
+
+# Backup and compilation metadata
+*.bak
+*.cr.mti
